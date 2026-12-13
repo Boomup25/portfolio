@@ -1,46 +1,23 @@
 const skillGroups = [
-  {
-    category: "Frontend",
-    items: ["React", "Next.js", "TypeScript", "HTML & CSS"],
-  },
-  {
-    category: "Backend",
-    items: ["C#", ".NET", "Node.js", "Express", "REST APIs"],
-  },
-  {
-    category: "Data",
-    items: ["PostgreSQL", "SQL Server", "Entity Framework"],
-  },
-  {
-    category: "Delivery",
-    items: ["Railway", "Docker", "Git", "GitHub"],
-  },
+  { category: "Frontend", items: ["React", "Next.js", "TypeScript", "HTML & CSS"] },
+  { category: "Backend", items: ["C#", ".NET", "Node.js", "Express", "REST APIs"] },
+  { category: "Data", items: ["PostgreSQL", "SQL Server", "Entity Framework"] },
+  { category: "Delivery", items: ["Railway", "Docker", "Git", "GitHub Actions"] },
+  { category: "Agentic coding", items: ["Codex", "Claude", "MCP", "Parallel development", "Automated QA and review"] },
 ];
 
 export default function Skills() {
   return (
-    <section className="section section--soft" id="capabilities">
-      <div className="section-wrap">
-        <div className="section-heading">
-          <div>
-            <p className="eyebrow">Tools of the trade</p>
-            <h2>Comfortable across the stack.</h2>
+    <section className="section-wrap skills" id="capabilities" aria-labelledby="skills-title">
+      <h2 id="skills-title">Technical skills</h2>
+      <dl className="skills__list">
+        {skillGroups.map(({ category, items }) => (
+          <div key={category}>
+            <dt>{category}</dt>
+            <dd>{items.join(", ")}</dd>
           </div>
-          <p className="section-heading__aside">
-            A focused toolkit for building, connecting, and shipping web software.
-          </p>
-        </div>
-        <div className="skills-grid">
-          {skillGroups.map((group) => (
-            <div className="skill-group" key={group.category}>
-              <h3>{group.category}</h3>
-              <div className="tag-list">
-                {group.items.map((item) => <span key={item}>{item}</span>)}
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
+        ))}
+      </dl>
     </section>
   );
 }

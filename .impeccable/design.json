@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T01:21:09.878Z",
+  "title": "Design System: Colin Harrison Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "displayName": "Deep ink",
+        "role": "neutral",
+        "canonical": "#10141e",
+        "tonalRamp": [
+          "oklch(15% 0.005 265)",
+          "oklch(26% 0.009 265)",
+          "oklch(38% 0.014 265)",
+          "oklch(49% 0.018 265)",
+          "oklch(61% 0.020 265)",
+          "oklch(72% 0.014 265)",
+          "oklch(84% 0.007 265)",
+          "oklch(95% 0.002 265)"
+        ]
+      },
+      "muted": {
+        "displayName": "Muted slate",
+        "role": "neutral",
+        "canonical": "#4b586e",
+        "tonalRamp": [
+          "oklch(15% 0.010 262)",
+          "oklch(26% 0.018 262)",
+          "oklch(38% 0.028 262)",
+          "oklch(49% 0.036 262)",
+          "oklch(61% 0.040 262)",
+          "oklch(72% 0.027 262)",
+          "oklch(84% 0.014 262)",
+          "oklch(95% 0.004 262)"
+        ]
+      },
+      "line": {
+        "displayName": "Blue-gray line",
+        "role": "neutral",
+        "canonical": "#d6dfec",
+        "tonalRamp": [
+          "oklch(15% 0.006 255)",
+          "oklch(26% 0.012 255)",
+          "oklch(38% 0.017 255)",
+          "oklch(49% 0.023 255)",
+          "oklch(61% 0.025 255)",
+          "oklch(72% 0.017 255)",
+          "oklch(84% 0.009 255)",
+          "oklch(95% 0.002 255)"
+        ]
+      },
+      "paper": {
+        "displayName": "Cool paper",
+        "role": "neutral",
+        "canonical": "#f7f9fc",
+        "tonalRamp": [
+          "oklch(15% 0.003 255)",
+          "oklch(26% 0.006 255)",
+          "oklch(38% 0.008 255)",
+          "oklch(49% 0.011 255)",
+          "oklch(61% 0.012 255)",
+          "oklch(72% 0.008 255)",
+          "oklch(84% 0.004 255)",
+          "oklch(95% 0.001 255)"
+        ]
+      },
+      "accent": {
+        "displayName": "Sapphire",
+        "role": "primary",
+        "canonical": "#164ee8",
+        "tonalRamp": [
+          "oklch(15% 0.059 264)",
+          "oklch(26% 0.108 264)",
+          "oklch(38% 0.164 264)",
+          "oklch(49% 0.211 264)",
+          "oklch(61% 0.235 264)",
+          "oklch(72% 0.160 264)",
+          "oklch(84% 0.082 264)",
+          "oklch(95% 0.021 264)"
+        ]
+      },
+      "white": {
+        "displayName": "White",
+        "role": "neutral",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(49% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Two-line name"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section heading"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project or service"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Section prose"
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Desktop navigation"
+      }
+    },
+    "shadows": [
+      {
+        "name": "work-action",
+        "value": "0 8px 20px #063fc924",
+        "purpose": "Highlight Explore work."
+      },
+      {
+        "name": "preview",
+        "value": "0 14px 28px -6px rgb(22 45 85 / 22%), 0 3px 6px rgb(22 45 85 / 7%)",
+        "purpose": "Separate the screenshot from its tint."
+      },
+      {
+        "name": "contact-action",
+        "value": "0 4px 10px rgb(19 33 64 / 10%)",
+        "purpose": "Lift the header and email actions."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Menu, arrows and preview transitions."
+      },
+      {
+        "name": "preview",
+        "value": "620ms",
+        "purpose": "Scale and shadow on hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "hero-columns",
+        "value": "1050px"
+      },
+      {
+        "name": "navigation",
+        "value": "800px"
+      },
+      {
+        "name": "hero-stack",
+        "value": "760px"
+      },
+      {
+        "name": "gallery",
+        "value": "700px"
+      },
+      {
+        "name": "gutter",
+        "value": "600px"
+      },
+      {
+        "name": "skills",
+        "value": "480px"
+      },
+      {
+        "name": "hero-actions",
+        "value": "370px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Explore work",
+      "kind": "button",
+      "refersTo": "button-work",
+      "description": "Primary hero action.",
+      "html": "<a class=\"ds-work\" href=\"#work\">Explore work<svg viewBox=\"0 0 20 20\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 3v14m-6-6 6 6 6-6\"/></svg></a>",
+      "css": ".ds-work{font-family:Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;line-height:1.5;font-size:1rem;font-weight:720;gap:12px;min-height:52px;color:white;background:var(--accent,#164ee8);border-radius:100px;padding:0 25px;box-shadow:0 8px 20px #063fc924}.ds-work:focus-visible{outline:3px solid var(--accent,#164ee8);outline-offset:4px}.ds-work:active{text-decoration:none}.ds-work:hover{background:#103fca}@media(prefers-reduced-motion:no-preference){.ds-work svg{transition:transform 350ms cubic-bezier(.2,.8,.3,1)}.ds-work:hover svg{transform:translateY(3px)}}"
+    },
+    {
+      "name": "Get in touch",
+      "kind": "button",
+      "refersTo": "button-touch",
+      "description": "Secondary hero action.",
+      "html": "<a class=\"ds-touch\" href=\"#contact\">Get in touch<svg viewBox=\"0 0 20 20\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 16 16 4M5 4h11v11\"/></svg></a>",
+      "css": ".ds-touch{font-family:Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;line-height:1.5;font-size:1rem;font-weight:720;gap:12px;min-height:52px;color:var(--ink,#10141e)}.ds-touch:focus-visible{outline:3px solid var(--accent,#164ee8);outline-offset:4px}.ds-touch:active{text-decoration:none}.ds-touch:hover{color:var(--accent,#164ee8)}@media(prefers-reduced-motion:no-preference){.ds-touch svg{transition:transform 350ms cubic-bezier(.2,.8,.3,1)}.ds-touch:hover svg{transform:translate(2px,-2px)}}"
+    },
+    {
+      "name": "Let’s talk",
+      "kind": "button",
+      "refersTo": "button-talk",
+      "description": "Header contact action.",
+      "html": "<a class=\"ds-talk\" href=\"#contact\">Let’s talk<svg viewBox=\"0 0 20 20\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 16 16 4M5 4h11v11\"/></svg></a>",
+      "css": ".ds-talk{font-family:Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;line-height:1.5;font-size:.925rem;font-weight:650;gap:9px;min-height:44px;box-shadow:0 4px 10px rgb(19 33 64 / 10%);color:white;background:var(--ink,#10141e);border-radius:999px;padding:0 21px}.ds-talk:focus-visible{outline:3px solid var(--accent,#164ee8);outline-offset:4px}.ds-talk:active{text-decoration:none}.ds-talk:hover{background:var(--accent,#164ee8)}@media(prefers-reduced-motion:no-preference){.ds-talk svg{transition:transform 350ms cubic-bezier(.2,.8,.3,1)}.ds-talk:hover svg{transform:translate(2px,-2px)}}"
+    },
+    {
+      "name": "Email Colin",
+      "kind": "button",
+      "refersTo": "button-email",
+      "description": "Email action on the contact gradient.",
+      "html": "<div class=\"ds-contact\"><a class=\"ds-email\" href=\"mailto:colin@harrisonsoftwarellc.com?subject=Software%20project%20inquiry\">Email Colin<svg viewBox=\"0 0 20 20\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 16 16 4M5 4h11v11\"/></svg></a></div>",
+      "css": ".ds-contact{padding:20px;background:linear-gradient(110deg,#0b37af,#164ee8)}.ds-email{font-family:Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;line-height:1.5;font-size:1rem;font-weight:720;gap:9px;min-height:54px;box-shadow:0 4px 10px rgb(19 33 64 / 10%);color:var(--ink,#10141e);background:white;border-radius:999px;padding:0 26px}.ds-email:focus-visible{outline:3px solid white;outline-offset:4px}.ds-email:active{text-decoration:none}.ds-email:hover{background:#e8f1ff}@media(prefers-reduced-motion:no-preference){.ds-email svg{transition:transform 350ms cubic-bezier(.2,.8,.3,1)}.ds-email:hover svg{transform:translate(2px,-2px)}}"
+    },
+    {
+      "name": "Navigation links",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Desktop anchor links.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Primary navigation\"><a href=\"#work\">Work</a><a href=\"#services\">Services</a><a href=\"#approach\">Approach</a><a href=\"#about\">About</a></nav>",
+      "css": ".ds-nav{display:flex;flex-wrap:wrap;gap:clamp(24px,3vw,46px);background:rgb(247 249 252 / 73%);backdrop-filter:saturate(155%) blur(22px)}.ds-nav a{font-family:Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;line-height:1.5;min-height:44px;font-size:.925rem;font-weight:650;letter-spacing:-.015em;color:#303a4f}.ds-nav a:focus-visible{outline:3px solid var(--accent,#164ee8);outline-offset:4px}.ds-nav a:active{text-decoration:none}.ds-nav a:hover{color:var(--accent,#164ee8)}"
+    },
+    {
+      "name": "Pause animation",
+      "kind": "button",
+      "refersTo": "motion-control",
+      "description": "Playback control in the running state.",
+      "html": "<button class=\"ds-motion\" aria-label=\"Pause animation\" type=\"button\"><svg viewBox=\"0 0 20 20\" width=\"18\" height=\"18\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M5 4h3.5v12H5zm6.5 0H15v12h-3.5z\"/></svg></button>",
+      "css": ".ds-motion{font-family:Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;line-height:1.5;cursor:pointer;border:none;border-radius:50%;width:44px;height:44px;color:#293e62;background:#e4ecf9d9;backdrop-filter:blur(12px)}.ds-motion:focus-visible{outline:3px solid var(--accent,#164ee8);outline-offset:4px}.ds-motion:active{color:#293e62}.ds-motion:hover{background:#d6e3fa}@media(prefers-reduced-motion:no-preference){.ds-motion{transition:transform .35s cubic-bezier(.2,.8,.3,1)}.ds-motion:hover{transform:scale(1.06)}}"
+    },
+    {
+      "name": "Glass C",
+      "kind": "custom",
+      "refersTo": "glass-fallback",
+      "description": "Static CSS fallback when WebGL is unavailable.",
+      "html": "<div class=\"ds-glass\" aria-hidden=\"true\"></div>",
+      "css": ".ds-glass{width:min(78%,280px);aspect-ratio:1;margin:20px auto;border-radius:50%;background:conic-gradient(from 3deg,#1742ec,#9de2ff 13%,transparent 13% 32%,#3f64fb 32%,#91dafa 46%,#2146d3 68%,#bed2ff 78%,#1742ec);mask:radial-gradient(closest-side,transparent 48%,black 49% 99%,transparent 100%);transform:rotate(-9deg)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Folded optical glass",
+    "overview": "The Harrison Software circuit H turns beside Colin’s name. Visitors can switch to the folded glass C. Moving the pointer changes how both forms catch the light.\n\nClients can see what each application does. Hiring teams can scan the technology list directly beneath that description. Both can open the software or reach Colin by email.",
+    "keyCharacteristics": [
+      "A two-line name with a sapphire full stop",
+      "Five project previews and a working demonstration of Agent Command Center",
+      "One glass monogram at a time, each with a still alternative"
+    ],
+    "rules": [
+      {
+        "name": "The Glass Rule",
+        "body": "Keep the sculpture in the hero and let its blue light reappear in the translucent header and numbered steps.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve the 3px focus outline and 4px offset.",
+      "Do retain the original portrait and four project screenshots from `d78a0f2` when restyling their frames."
+    ],
+    "donts": [
+      "Don't require motion or a mouse to explore the work.",
+      "Don't replace the software previews with generated imagery."
+    ]
+  }
+}
