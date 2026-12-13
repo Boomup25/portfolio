@@ -47,6 +47,18 @@ const projects = [
     link: "https://jarvis-production-83c4.up.railway.app/",
     linkLabel: "Open the app",
   },
+  {
+    number: "05",
+    type: "Agent operations",
+    title: "Agent Command Center",
+    description:
+      "A private dashboard for directing a team of AI coding agents, showing live runs, task handoffs, QA and review results, and the decisions waiting on the owner.",
+    tech: ["React / TypeScript", "ASP.NET Core", "PostgreSQL", "SignalR"],
+    image: "/command-center-preview.png",
+    imageAlt: "Agent Command Center overview dashboard preview",
+    link: "https://agents.harrisonsoftwarellc.com/",
+    linkLabel: "Open the app",
+  },
 ];
 
 function ProjectCard({ project, featured }) {
