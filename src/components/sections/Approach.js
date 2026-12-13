@@ -1,46 +1,35 @@
 const steps = [
   {
-    number: "01",
-    title: "Get clear on the problem",
+    title: "Understand the problem",
     description:
-      "Start with the people using the software, the workflow, and what a useful first delivery needs to accomplish.",
+      "We start with the people using the software, walk through their workflow, and agree on what the first release needs to do.",
   },
   {
-    number: "02",
-    title: "Build in visible steps",
+    title: "Build in small steps",
     description:
-      "Break the work into focused pieces, share progress, and make room to adjust as the product takes shape.",
+      "I break the work into focused pieces and share progress so you can give feedback while the product takes shape.",
   },
   {
-    number: "03",
     title: "Ship and hand it over",
     description:
-      "Bring the work to a usable finish with a deployment and the notes your team needs to keep moving.",
+      "I deploy the software and leave your team with the notes they need to keep it running and build on it.",
   },
 ];
 
 export default function Approach() {
   return (
-    <section className="approach section" id="approach">
+    <section className="approach" id="approach" aria-labelledby="approach-title" tabIndex={-1}>
       <div className="section-wrap">
-        <div className="section-heading section-heading--light">
-          <div>
-            <p className="eyebrow">Working together</p>
-            <h2>Clear communication. Useful progress.</h2>
-          </div>
-          <p className="section-heading__aside">
-            A straightforward path from the first conversation to software your team can use.
-          </p>
-        </div>
-        <div className="approach-grid">
-          {steps.map((step) => (
-            <article className="approach-step" key={step.number}>
-              <span>{step.number}</span>
-              <h3>{step.title}</h3>
-              <p>{step.description}</p>
-            </article>
+        <h2 id="approach-title">My approach</h2>
+        <ol className="approach__steps">
+          {steps.map(({ title, description }, index) => (
+            <li key={title}>
+              <span aria-hidden="true">{index + 1}</span>
+              <h3>{title}</h3>
+              <p>{description}</p>
+            </li>
           ))}
-        </div>
+        </ol>
       </div>
     </section>
   );

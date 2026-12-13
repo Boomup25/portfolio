@@ -1,7 +1,7 @@
 {
   "short_name": "Colin",
-  "name": "Colin Harrison — Software Contractor",
-  "description": "Independent software engineering for full-stack web applications and workflow tools.",
+  "name": "Colin Harrison — Full-Stack Software Engineer",
+  "description": "Projects and skills of Colin Harrison, a full-stack software engineer and independent contractor.",
   "icons": [
     {
       "src": "brand-icon.svg",
@@ -12,6 +12,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#315e49",
-  "background_color": "#fbfcfa"
+  "theme_color": "#f7f9fc",
+  "background_color": "#f7f9fc"
 }

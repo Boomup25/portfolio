@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="32" fill="#315e49"/>
-  <text x="32" y="40" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="1" text-anchor="middle">CH</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 546 544">
+  <defs><linearGradient id="blue" x1="0" x2="1" y1="1" y2="0">
+    <stop stop-color="#063070"/><stop offset="1" stop-color="#139ff5"/>
+  </linearGradient></defs>
+  <path fill="url(#blue)" d="M0 0H171V262H128A41 41 0 1 0 131 284H179Q197 284 213 268L246 235Q290 191 351 191H392Q442 191 478 227L546 295V544H373V288H451V351A38 38 0 1 0 472 351V280Q472 266 458 266H352Q330 266 315 281L262 334Q225 372 178 372H119Q86 372 60 346L0 285Z M373 0H546V266L494 213Q450 169 392 169H373Z M0 319L44 363Q75 394 119 394H171V544H0Z M71 278A19.5 19.5 0 1 0 110 278A19.5 19.5 0 1 0 71 278 M443 388A18 18 0 1 0 479 388A18 18 0 1 0 443 388"/>
 </svg>
